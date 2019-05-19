@@ -12,3 +12,10 @@ https://www.sleuthkit.org/autopsy/docs/api-docs/4.3/mod_dev_page.html
 
 **QR code Java**  
 https://blog.csdn.net/weixin_39494923/article/details/79058799
+
+**Autopsy Ingest Modules Tutorial**  
+https://www.sleuthkit.org/autopsy/docs/api-docs/4.3/mod_ingest_page.html
+
+**The BlackBoard Tutorial**  
+http://www.sleuthkit.org/sleuthkit/docs/jni-docs/4.3/mod_bbpage.html
+

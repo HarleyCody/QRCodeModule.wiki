@@ -6,3 +6,9 @@ https://www.sleuthkit.org/autopsy/docs/api-docs/4.3/namespaceorg_1_1sleuthkit_1_
 
 **SampleContentViewer**  
 https://www.sleuthkit.org/autopsy/docs/api-docs/4.0/_sample_content_viewer_8java_source.html
+
+**Autopsy Java Development Setup**  
+https://www.sleuthkit.org/autopsy/docs/api-docs/4.3/mod_dev_page.html
+
+**QR code Java**  
+https://blog.csdn.net/weixin_39494923/article/details/79058799

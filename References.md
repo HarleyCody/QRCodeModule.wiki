@@ -22,3 +22,6 @@ http://www.sleuthkit.org/sleuthkit/docs/jni-docs/4.3/mod_bbpage.html
 **AHBM Ingest Module**
 https://github.com/pcbje/autopsy-ahbm/blob/master/src/com/pcbje/ahbm/AhbmIngestModule.java
 
+**Smut4autopsy**
+https://github.com/rajwitt/SmutDetect4Autopsy/blob/master/src/uk/co/smutdetect/autopsy/SmutDetectFileIngestModule.java
+

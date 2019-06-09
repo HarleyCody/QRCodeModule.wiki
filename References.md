@@ -19,3 +19,6 @@ https://www.sleuthkit.org/autopsy/docs/api-docs/4.3/mod_ingest_page.html
 **The BlackBoard Tutorial**  
 http://www.sleuthkit.org/sleuthkit/docs/jni-docs/4.3/mod_bbpage.html
 
+**AHBM Ingest Module**
+https://github.com/pcbje/autopsy-ahbm/blob/master/src/com/pcbje/ahbm/AhbmIngestModule.java
+
